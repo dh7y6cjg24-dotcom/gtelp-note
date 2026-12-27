@@ -661,6 +661,17 @@ code {
   color: var(--text-muted);
 }
 
+.checklist-pdf-note {
+  margin: 0.9rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-soft);
+}
+
+.checklist-pdf-note a {
+  font-weight: 600;
+}
+
 /* ── 푸터 ───────────────────────────────────────────── */
 
 .site-footer {
