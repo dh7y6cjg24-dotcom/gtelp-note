@@ -916,6 +916,48 @@ code {
   margin-bottom: 0;
 }
 
+.prose .compare-table {
+  width: 100%;
+  margin: 1.25rem 0 1.35rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.prose .compare-table th,
+.prose .compare-table td {
+  padding: 0.6rem 0.55rem;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.prose .compare-table thead th {
+  background: var(--surface-2);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.prose .compare-table tbody th {
+  background: var(--surface);
+  font-weight: 800;
+}
+
+.prose .compare-table tbody th span {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.prose .compare-table code {
+  white-space: normal;
+}
+
 /* ── 저자 안내·태그·관련 글·이동 ───────────────────── */
 
 .seller-note {
@@ -1151,6 +1193,15 @@ code {
 
   .prose .choices {
     grid-template-columns: 1fr;
+  }
+
+  .prose .compare-table {
+    font-size: 0.85rem;
+  }
+
+  .prose .compare-table th,
+  .prose .compare-table td {
+    padding: 0.5rem 0.4rem;
   }
 }
 
